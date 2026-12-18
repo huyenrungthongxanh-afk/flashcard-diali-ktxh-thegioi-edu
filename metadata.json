@@ -1,0 +1,8 @@
+{
+  "name": "Kinh tế – Xã hội Các Quốc gia & Châu lục",
+  "description": "Bộ 30 thẻ học tập lật 3D thông minh kèm mã QR, video minh họa và trắc nghiệm tương tác về đặc điểm tự nhiên, dân cư và kinh tế các quốc gia và châu lục.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

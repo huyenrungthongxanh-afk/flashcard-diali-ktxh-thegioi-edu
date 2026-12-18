@@ -1,0 +1,786 @@
+{
+  "app": "BoThe_KinhTeXaHoi_30The",
+  "exportedAt": "2026-11-29T16:08:48.282Z",
+  "overrides": {
+    "10": {
+      "title": "Trung Quốc – Công xưởng & Kinh tế số",
+      "location": "Nền kinh tế lớn thứ 2 thế giới",
+      "shortDesc": "Từ công cuộc cải cách mở cửa (1978), Trung Quốc vươn lên thành trung tâm sản xuất công nghiệp, xuất khẩu hàng hóa và đổi mới công nghệ số hàng đầu.",
+      "takeaway": "Cải cách mở cửa, phát triển đặc khu kinh tế ven biển và đầu tư mạnh vào hạ tầng – công nghệ cao đưa Trung Quốc thành nền kinh tế lớn thứ 2 thế giới.",
+      "imageUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iApFpBacOS5k/v0/1200x800.jpg",
+      "videoUrl": "https://youtu.be/FlE5OOrYgfU",
+      "aspects": [
+        {
+          "title": "Công xưởng sản xuất toàn cầu",
+          "text": "Đứng đầu thế giới về sản lượng thép, xi măng, ô tô điện, pin mặt trời, thiết bị điện tử và hàng tiêu dùng, nắm mắt xích trọng yếu trong chuỗi cung ứng."
+        },
+        {
+          "title": "Bứt phá công nghệ & Kinh tế số",
+          "text": "Dẫn đầu về thanh toán không tiền mặt, thương mại điện tử, mạng 5G, trí tuệ nhân tạo, công nghệ vũ trụ và mạng lưới đường sắt cao tốc dài nhất thế giới."
+        },
+        {
+          "title": "Nông nghiệp sản lượng lớn",
+          "text": "Chỉ chiếm dưới 10% đất canh tác thế giới nhưng nuôi sống gần 1/5 nhân loại; đứng đầu thế giới về sản lượng lúa gạo, lúa mì, chè, thịt lợn và thủy sản."
+        },
+        {
+          "title": "Mở rộng nội địa & Thương mại",
+          "text": "Ngoài các đặc khu duyên hải (Thâm Quyến, Thượng Hải), Trung Quốc đẩy mạnh phát triển miền Tây và kết nối thương mại qua nhiều hành lang vận tải quốc tế."
+        }
+      ]
+    },
+    "11": {
+      "title": "Ấn Độ – Dân số trẻ & Văn minh",
+      "location": "Nam Á · Quốc gia đông dân nhất thế giới",
+      "shortDesc": "Nền văn minh lâu đời bên lưu vực sông Ấn – sông Hằng, nay là quốc gia đông dân nhất hành tinh với lợi thế lực lượng lao động trẻ khổng lồ.",
+      "takeaway": "Cơ cấu dân số trẻ, đông dân nhất thế giới và trình độ tiếng Anh – toán học tốt là đòn bẩy nhân lực lớn nhất của Ấn Độ.",
+      "imageUrl": "https://a-z-animals.com/media/2023/01/shutterstock_2168969481-1024x683.jpg",
+      "videoUrl": "https://youtu.be/TAx6LB5-eoU",
+      "aspects": [
+        {
+          "title": "Vị trí & Tự nhiên Nam Á",
+          "text": "Nằm trên bán đảo Ấn Độ rộng lớn: phía bắc có dãy Hi-ma-lay-a chắn gió lạnh, ở giữa là đồng bằng sông Ấn – sông Hằng phì nhiêu, phía nam là sơn nguyên Đê-can."
+        },
+        {
+          "title": "Quốc gia đông dân nhất",
+          "text": "Vượt mốc 1,43 tỉ người, trở thành nước đông dân nhất thế giới. Mật độ dân số rất cao, đặc biệt dọc lưu vực sông Hằng và các vùng ven biển."
+        },
+        {
+          "title": "Lợi thế dân số vàng",
+          "text": "Độ tuổi trung bình trẻ (dưới 30 tuổi), bổ sung hàng triệu lao động mỗi năm cho các ngành công nghiệp chế biến và dịch vụ toàn cầu."
+        },
+        {
+          "title": "Đa dạng văn hóa – tôn giáo",
+          "text": "Đất nước đa ngôn ngữ, đa sắc tộc với Ấn Độ giáo chiếm đa số cùng cộng đồng Hồi giáo lớn; nổi tiếng với công trình Taj Mahal và điện ảnh Bollywood."
+        }
+      ]
+    },
+    "12": {
+      "title": "Ấn Độ – Cách mạng Xanh & Công nghệ",
+      "location": "Nam Á · Trung tâm phần mềm Bangalore",
+      "shortDesc": "Vươn lên tự chủ lương thực nhờ Cách mạng Xanh và Cách mạng Trắng, đồng thời trở thành cường quốc xuất khẩu phần mềm, dược phẩm và vũ trụ.",
+      "takeaway": "Ấn Độ kết hợp chuyển đổi nông nghiệp bền vững với thế mạnh vượt trội về công nghệ thông tin, dược phẩm và dịch vụ số.",
+      "imageUrl": "https://vi.411answers.com/uploads/db/dbc2f3b596313ff6ff887bf872227b3ba01e00ad.jpg",
+      "videoUrl": "https://youtu.be/uvMqv2SRb6k",
+      "aspects": [
+        {
+          "title": "Cách mạng Xanh & Trắng",
+          "text": "Ứng dụng giống mới, thủy lợi và cơ giới hóa giúp Ấn Độ từ nước thiếu lương thực trở thành nước xuất khẩu gạo, lúa mì và sản xuất sữa lớn nhất thế giới."
+        },
+        {
+          "title": "Thủ phủ phần mềm toàn cầu",
+          "text": "Thành phố Bangalore (Bengaluru) được mệnh danh là \"Thung lũng Silicon của Châu Á\", dẫn đầu về gia công phần mềm, dịch vụ CNTT và kỹ sư công nghệ."
+        },
+        {
+          "title": "Dược phẩm & Công nghiệp",
+          "text": "Được gọi là \"hiệu thuốc của thế giới\" nhờ sản xuất vắc-xin và thuốc generic quy mô lớn; phát triển mạnh luyện kim, dệt may, ô tô và hóa chất."
+        },
+        {
+          "title": "Thành tựu khoa học vũ trụ",
+          "text": "Cơ quan vũ trụ ISRO đạt bước tiến lớn với chi phí tối ưu, nổi bật là sứ mệnh đổ bộ thành công gần cực Nam Mặt Trăng (Chandrayaan-3)."
+        }
+      ]
+    },
+    "13": {
+      "title": "Đông Nam Á – Vị trí & Khí hậu",
+      "location": "Đông Nam Châu Á · Lục địa & Hải đảo",
+      "shortDesc": "Vị trí cầu nối chiến lược giữa lục địa Á – Âu và Ô-xtrây-li-a, án ngữ tuyến hàng hải huyết mạch nối Ấn Độ Dương với Thái Bình Dương.",
+      "takeaway": "Cấu trúc gồm Đông Nam Á lục địa và hải đảo cùng khí hậu nhiệt đới gió mùa – xích đạo tạo nên hệ sinh thái rừng và biển giàu có.",
+      "imageUrl": "https://bandohanhchinh.com/wp-content/uploads/2018/03/DONG-NAM-A-e1521121086128.jpg",
+      "videoUrl": "https://youtu.be/yAH8V_11zIk",
+      "aspects": [
+        {
+          "title": "Vị trí cầu nối hàng hải",
+          "text": "Nằm ở ngã tư đường biển quốc tế (đặc biệt eo biển Ma-lắc-ca), giữ vai trò giao thương sống còn giữa Đông Á, Nam Á, Trung Đông và Châu Âu."
+        },
+        {
+          "title": "Hai bộ phận lãnh thổ",
+          "text": "Đông Nam Á lục địa bị chia cắt bởi núi và các đồng bằng châu thổ sông lớn (Mê Công, Mê Nam, I-ra-oa-đi); Đông Nam Á hải đảo có hàng vạn đảo và nhiều núi lửa."
+        },
+        {
+          "title": "Khí hậu nóng ẩm quanh năm",
+          "text": "Phần lục địa mang khí hậu nhiệt đới gió mùa có hai mùa mưa – khô rõ rệt; phần hải đảo có khí hậu xích đạo ẩm nóng, mưa đều quanh năm."
+        },
+        {
+          "title": "Tài nguyên & Thách thức",
+          "text": "Giàu tài nguyên rừng nhiệt đới, dầu khí thềm lục địa, thiếc, thủy sản; đồng thời chịu nhiều tác động từ bão nhiệt đới, lũ lụt, động đất và nước biển dâng."
+        }
+      ]
+    },
+    "14": {
+      "title": "Dân cư & Văn hóa Đông Nam Á",
+      "location": "Hơn 680 triệu dân · 11 quốc gia",
+      "shortDesc": "Khu vực đông dân, lực lượng lao động trẻ năng động và là nơi giao thoa độc đáo giữa văn minh lúa nước bản địa với nhiều luồng văn hóa lớn.",
+      "takeaway": "Thống nhất trong đa dạng: nền văn minh lúa nước là sợi dây gắn kết hàng trăm dân tộc, ngôn ngữ và tôn giáo cùng chung sống hòa hợp.",
+      "imageUrl": "https://hoc24.vn/source/%C4%90%E1%BB%8BaTHCS/t12/van-hoa-cac-nuoc-dong-nam-a-1024x723.jpg",
+      "videoUrl": "https://youtu.be/Adv74Z02znE",
+      "aspects": [
+        {
+          "title": "Dân số đông & Thị trường lớn",
+          "text": "Quy mô hơn 680 triệu người (đông nhất là In-đô-nê-xi-a, Phi-líp-pin, Việt Nam), mật độ dân số cao ở đồng bằng châu thổ và đảo Gia-va."
+        },
+        {
+          "title": "Cơ cấu lao động trẻ",
+          "text": "Tỉ lệ người trong độ tuổi lao động lớn, năng động, tiếp thu nhanh công nghệ mới; tuy nhiên một số nước như Xin-ga-po, Thái Lan đang già hóa nhanh."
+        },
+        {
+          "title": "Giao thoa văn hóa đặc sắc",
+          "text": "Trên nền văn minh lúa nước bản địa, khu vực tiếp biến hài hòa ảnh hưởng văn hóa Ấn Độ, Trung Hoa, Hồi giáo và phương Tây."
+        },
+        {
+          "title": "Di sản kiến trúc – lễ hội",
+          "text": "Nổi tiếng với đền Ăng-co Vát, tháp Bô-rô-bu-đua, cố đô Huế, Luông Pha-băng cùng nhiều lễ hội té nước, lễ hội mùa màng đậm bản sắc."
+        }
+      ]
+    },
+    "15": {
+      "title": "Kinh tế Đông Nam Á chuyển dịch",
+      "location": "Vựa nông sản nhiệt đới & Công nghiệp mới",
+      "shortDesc": "Khu vực tăng trưởng năng động, giữ vị thế dẫn đầu xuất khẩu gạo, cao su, cà phê, dầu cọ đồng thời bứt phá về công nghiệp điện tử và du lịch biển.",
+      "takeaway": "Cơ cấu kinh tế Đông Nam Á đang chuyển dịch mạnh từ nông nghiệp truyền thống sang công nghiệp chế biến, công nghệ và dịch vụ du lịch – logistics.",
+      "imageUrl": "https://meeymap.com/tin-tuc/wp-content/uploads/2025/01/Kinh-te-Dong-Nam-A.jpg",
+      "videoUrl": "https://youtu.be/0YJkOkKUUx0",
+      "aspects": [
+        {
+          "title": "Vựa nông sản nhiệt đới",
+          "text": "Đứng hàng đầu thế giới về xuất khẩu gạo (Việt Nam, Thái Lan), cao su tự nhiên, dầu cọ (In-đô-nê-xi-a, Ma-lay-xi-a), cà phê và hồ tiêu."
+        },
+        {
+          "title": "Công nghiệp chế biến & FDI",
+          "text": "Thu hút mạnh dòng vốn đầu tư nước ngoài vào lắp ráp điện tử, bán dẫn, dệt may, ô tô và chế biến thực phẩm; hình thành chuỗi sản xuất khu vực."
+        },
+        {
+          "title": "Kinh tế số & Dịch vụ tài chính",
+          "text": "Xin-ga-po là trung tâm tài chính – hàng hải hàng đầu Châu Á. Kinh tế số, thương mại điện tử và dịch vụ logistics tăng trưởng nhanh khắp khu vực."
+        },
+        {
+          "title": "Du lịch biển đảo & Văn hóa",
+          "text": "Tài nguyên biển đảo phong phú (Vịnh Hạ Long, Ba-li, Phu-kệt, Pa-la-oan) kết hợp ẩm thực và di sản giúp du lịch đóng góp lớn vào GDP."
+        }
+      ]
+    },
+    "16": {
+      "title": "Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
+      "location": "Thành lập 8/8/1967 · 10 quốc gia thành viên",
+      "shortDesc": "Tổ chức hợp tác toàn diện vì hòa bình, ổn định và thịnh vượng chung, vận hành theo Cộng đồng ASEAN với 3 trụ cột chiến lược.",
+      "takeaway": "Cộng đồng ASEAN xây dựng một thị trường và cơ sở sản xuất thống nhất dựa trên 3 trụ cột: Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội.",
+      "imageUrl": "https://watcher.guru/news/wp-content/uploads/2024/06/asean-2024.jpg",
+      "videoUrl": "https://youtu.be/XnUuxWrmM-w",
+      "aspects": [
+        {
+          "title": "Quá trình hình thành",
+          "text": "Thành lập ngày 8/8/1967 tại Băng Cốc (Thái Lan) với 5 nước sáng lập; nay gồm 10 quốc gia thành viên (Việt Nam gia nhập ngày 28/7/1995)."
+        },
+        {
+          "title": "3 trụ cột Cộng đồng ASEAN",
+          "text": "Thành lập năm 2015 với 3 trụ cột: Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
+        },
+        {
+          "title": "Liên kết kinh tế AEC",
+          "text": "Cắt giảm thuế quan nội khối (AFTA), tạo thuận lợi cho đầu tư, di chuyển lao động tay nghề cao và nâng cao sức cạnh tranh chung của khu vực."
+        },
+        {
+          "title": "Vai trò & Thách thức",
+          "text": "Giữ vai trò trung tâm trong cấu trúc hợp tác Châu Á – Thái Bình Dương; đồng thời nỗ lực thu hẹp khoảng cách trình độ phát triển giữa các thành viên."
+        }
+      ]
+    },
+    "17": {
+      "title": "Châu Phi – Sơn nguyên & Khí hậu khô nóng",
+      "location": "Đối xứng qua Xích đạo · ~30,3 triệu km²",
+      "shortDesc": "Châu lục có địa hình như một khối sơn nguyên khổng lồ, sở hữu hoang mạc Xa-ha-ra rộng nhất thế giới và khí hậu khô nóng bậc nhất.",
+      "takeaway": "Đường Xích đạo đi qua gần chính giữa khiến các đới khí hậu và cảnh quan Châu Phi phân bố gần như đối xứng từ Bắc xuống Nam.",
+      "imageUrl": "https://3.bp.blogspot.com/-1ejYxJcaCAo/VlV85xX-zhI/AAAAAAAAMy4/1N9Nf8nuzpI/s1600/1chau%2Bphi%2Btn.jpg",
+      "videoUrl": "https://youtu.be/6dGOooAYW_s",
+      "aspects": [
+        {
+          "title": "Khối sơn nguyên cao đồ sộ",
+          "text": "Độ cao trung bình khoảng 750 m, địa hình tương đối bằng phẳng với nhiều bồn địa lớn (Công-gô, Ca-la-ha-ri) xen kẽ các sơn nguyên Đông Phi, Ê-ti-ô-pi."
+        },
+        {
+          "title": "Khí hậu khô nóng nhất thế giới",
+          "text": "Phần lớn lãnh thổ nằm giữa hai chí tuyến, đường bờ biển ít bị cắt xẻ nên ảnh hưởng của biển không vào sâu, hình thành hoang mạc Xa-ha-ra rộng trên 9 triệu km²."
+        },
+        {
+          "title": "Đối xứng cảnh quan",
+          "text": "Từ Xích đạo về hai phía lần lượt là rừng rậm xích đạo, xavan rộng lớn, hoang mạc nhiệt đới và cận nhiệt địa trung hải ở hai đầu Bắc – Nam."
+        },
+        {
+          "title": "Sông hồ & Hệ sinh thái",
+          "text": "Có sông Nin dài nhất thế giới, sông Công-gô nhiều nước thứ hai thế giới và các hồ kiến tạo lớn ở Đông Phi (Víc-to-ri-a, Tan-ga-ni-ca); hệ động vật xavan cực phong phú."
+        }
+      ]
+    },
+    "18": {
+      "title": "Dân cư & Xã hội Châu Phi",
+      "location": "Hơn 1,45 tỉ dân · Tốc độ tăng nhanh nhất thế giới",
+      "shortDesc": "Châu lục có cơ cấu dân số trẻ nhất và tỉ suất gia tăng tự nhiên cao nhất hành tinh, mở ra tiềm năng nhân lực lớn nhưng kèm nhiều thách thức xã hội.",
+      "takeaway": "Tăng dân số nhanh nhất thế giới tạo nguồn lao động trẻ dồi dào, đồng thời đặt ra bài toán cấp bách về lương thực, việc làm, y tế và giáo dục.",
+      "imageUrl": "https://www.makemoney.ng/wp-content/uploads/2023/03/African-population.jpeg",
+      "videoUrl": "https://youtu.be/0lWTAIfzBW4",
+      "aspects": [
+        {
+          "title": "Gia tăng dân số cao nhất",
+          "text": "Tỉ suất gia tăng dân số tự nhiên trên 2%/năm — cao nhất trong các châu lục, khiến quy mô dân số Châu Phi tăng nhanh nhất thế giới."
+        },
+        {
+          "title": "Cơ cấu dân số rất trẻ",
+          "text": "Hơn 40% dân số ở độ tuổi dưới 15 và độ tuổi trung bình khoảng 19 tuổi, hứa hẹn nguồn lao động khổng lồ trong những thập niên tới."
+        },
+        {
+          "title": "Phân bố dân cư cực lệch",
+          "text": "Dân cư tập trung dày ở thung lũng sông Nin, vùng duyên hải Bắc Phi, vịnh Ghi-nê và Đông Phi; gần như không có người ở sâu trong hoang mạc Xa-ha-ra."
+        },
+        {
+          "title": "Thách thức phát triển xã hội",
+          "text": "Nhiều khu vực còn đối mặt với nghèo đói, thiếu nước sạch, dịch bệnh, xung đột cục bộ và đô thị hóa tự phát thiếu hạ tầng đồng bộ."
+        }
+      ]
+    },
+    "19": {
+      "title": "Khoáng sản & Kinh tế Châu Phi",
+      "location": "Giàu vàng, kim cương, dầu mỏ, cô-ban",
+      "shortDesc": "Sở hữu kho báu khoáng sản chiến lược bậc nhất thế giới nhưng phần lớn nền kinh tế vẫn chủ yếu xuất khẩu nguyên liệu thô và nông sản nhiệt đới.",
+      "takeaway": "Chuyển từ xuất khẩu khoáng sản – nông sản thô sang chế biến sâu, năng lượng mặt trời và kết nối thị trường chung AfCFTA là hướng đi của Châu Phi.",
+      "imageUrl": "https://clickpetroleoegas.com.br/wp-content/uploads/2025/12/PIB-de-paises-africanos.jpg",
+      "videoUrl": "https://youtu.be/aejreLhANsY",
+      "aspects": [
+        {
+          "title": "Kho tàng khoáng sản toàn cầu",
+          "text": "Đứng đầu thế giới về trữ lượng vàng, kim cương, bạch kim (Nam Phi), cô-ban (CHDC Công-gô), phốt phát (Ma-rốc) và rất giàu dầu mỏ (Ni-giê-ri-a, An-giê-ri)."
+        },
+        {
+          "title": "Nông nghiệp hướng xuất khẩu",
+          "text": "Trồng nhiều cây công nghiệp nhiệt đới như ca cao (Bờ Biển Ngà, Ga-na chiếm hơn 60% thế giới), cà phê, chè, bông; tuy nhiên nông nghiệp lương thực còn bấp bênh."
+        },
+        {
+          "title": "Phát triển không đồng đều",
+          "text": "Cộng hòa Nam Phi, Ai Cập, Ma-rốc, Ni-giê-ri-a có công nghiệp và dịch vụ khá phát triển; nhiều nước Châu Phi hạ Xa-ha-ra vẫn có thu nhập bình quân thấp."
+        },
+        {
+          "title": "Cơ hội mới từ liên kết & Du lịch",
+          "text": "Khu vực thương mại tự do lục địa Châu Phi (AfCFTA), tiềm năng điện mặt trời khổng lồ và du lịch sinh thái xavan (Kê-ni-a, Tan-da-ni-a) đang mở ra động lực mới."
+        }
+      ]
+    },
+    "20": {
+      "title": "Châu Mỹ – Trải dài qua mọi vĩ độ",
+      "location": "Hoàn toàn ở bán cầu Tây · ~42 triệu km²",
+      "shortDesc": "Châu lục duy nhất trải dài gần như trọn vẹn từ vùng cực Bắc xuống gần cực Nam, nổi bật với hệ thống núi trẻ Coóc-đi-e và An-đét dọc bờ Tây.",
+      "takeaway": "Cấu trúc địa hình 3 dải theo chiều kinh tuyến (núi cao phía Tây, đồng bằng rộng ở giữa, núi già/sơn nguyên phía Đông) lặp lại ở cả Bắc và Nam Mỹ.",
+      "imageUrl": "https://epacket.vn/wp-content/uploads/2023/08/Chau-My-gom-nhung-nuoc-nao.png",
+      "videoUrl": "https://youtu.be/8wMRi-fcoGM",
+      "aspects": [
+        {
+          "title": "Vị trí ở bán cầu Tây",
+          "text": "Gồm lục địa Bắc Mỹ, eo đất Trung Mỹ – quần đảo Ăng-ti và lục địa Nam Mỹ; ngăn cách với các châu lục khác bởi Đại Tây Dương và Thái Bình Dương."
+        },
+        {
+          "title": "3 dải địa hình dọc kinh tuyến",
+          "text": "Phía Tây là hệ thống núi trẻ cao đồ sộ (Coóc-đi-e ở Bắc Mỹ, An-đét dài nhất thế giới ở Nam Mỹ); ở giữa là đồng bằng rộng; phía Đông là núi già A-pa-lát và sơn nguyên Bra-xin."
+        },
+        {
+          "title": "Đủ mọi đới khí hậu",
+          "text": "Trải dài qua hơn 120 vĩ độ nên có đủ khí hậu hàn đới, ôn đới, cận nhiệt, nhiệt đới đến xích đạo; phân hóa rõ từ Bắc xuống Nam và từ Tây sang Đông."
+        },
+        {
+          "title": "Hệ thống sông hồ khổng lồ",
+          "text": "Sở hữu lưu vực sông A-ma-dôn nhiều nước nhất thế giới, sông Mi-xi-xi-pi – Mi-xu-ri và hệ thống Ngũ Hồ nước ngọt lớn nhất hành tinh."
+        }
+      ]
+    },
+    "21": {
+      "title": "Dân cư & Hai vùng văn hóa Châu Mỹ",
+      "location": "Bắc Mỹ (Anh-glô) & Mỹ La-tinh",
+      "shortDesc": "Kết quả của lịch sử di cư và hòa huyết sâu rộng giữa cư dân bản địa Anh-điêng với người nhập cư từ Châu Âu, Châu Phi và Châu Á.",
+      "takeaway": "Châu Mỹ phân chia rõ thành hai không gian văn hóa – kinh tế lớn: Bắc Mỹ phát triển cao (Hoa Kỳ, Ca-na-đa) và khu vực Mỹ La-tinh giàu bản sắc.",
+      "imageUrl": "https://pantravel.vn/wp-content/uploads/2023/11/mau-sac-ruc-ro-tai-carnival-nam-my.jpg",
+      "videoUrl": "https://youtu.be/MfozKaClH3g",
+      "aspects": [
+        {
+          "title": "Cư dân bản địa & Di cư",
+          "text": "Chủ nhân đầu tiên là người Anh-điêng và người E-xki-mô. Từ sau thế kỷ XV, các làn sóng nhập cư từ Châu Âu, Châu Phi và Châu Á tạo nên thành phần dân cư đa chủng tộc."
+        },
+        {
+          "title": "Khu vực Bắc Mỹ",
+          "text": "Gồm Hoa Kỳ và Ca-na-đa, sử dụng phổ biến tiếng Anh và tiếng Pháp, trình độ phát triển kinh tế – khoa học công nghệ hàng đầu thế giới."
+        },
+        {
+          "title": "Khu vực Mỹ La-tinh",
+          "text": "Gồm Mê-hi-cô, Trung Mỹ, vùng Ca-ri-bê và Nam Mỹ; ngôn ngữ chính là tiếng Tây Ban Nha và Bồ Đào Nha; nổi tiếng với văn hóa lễ hội, âm nhạc sôi động."
+        },
+        {
+          "title": "Đô thị hóa rất cao",
+          "text": "Cả Bắc Mỹ và Nam Mỹ đều có tỉ lệ dân thành thị trên 80%; nhiều siêu đô thị như Niu Oóc, Mê-hi-cô Xi-ti, Xao Pao-lô, Bu-ê-nốt Ai-rét."
+        }
+      ]
+    },
+    "22": {
+      "title": "Hoa Kỳ – Tài nguyên & Xã hội nhập cư",
+      "location": "Bắc Mỹ · ~9,8 triệu km² · Hơn 335 triệu dân",
+      "shortDesc": "Quốc gia rộng lớn tiếp giáp hai đại dương lớn, giàu tài nguyên thiên nhiên và sở hữu xã hội đa văn hóa thu hút nhân tài từ khắp thế giới.",
+      "takeaway": "Tài nguyên đa dạng, vị trí giáp Đại Tây Dương – Thái Bình Dương và chính sách thu hút chất xám toàn cầu tạo nền tảng sức mạnh cho Hoa Kỳ.",
+      "imageUrl": "https://cdn.polaris-esim.tw/image/openai/countries/generated/us_vi.jpg",
+      "videoUrl": "https://youtu.be/bp4Zus3W598",
+      "aspects": [
+        {
+          "title": "Vị trí & Lãnh thổ rộng lớn",
+          "text": "Gồm phần trung tâm Bắc Mỹ, bang A-la-xca và quần đảo Ha-oai. Giáp cả Đại Tây Dương lẫn Thái Bình Dương, thuận lợi mở rộng giao thương toàn cầu."
+        },
+        {
+          "title": "Tài nguyên dồi dào",
+          "text": "Đồng bằng trung tâm phì nhiêu hàng đầu thế giới; trữ lượng lớn than đá, dầu mỏ, khí đá phiến, đồng, sắt và diện tích rừng rộng lớn."
+        },
+        {
+          "title": "Xã hội nhập cư & Nhân tài",
+          "text": "Dân số đông thứ 3 thế giới, gia tăng đáng kể nhờ nhập cư. Hoa Kỳ thu hút lượng lớn nhà khoa học, kỹ sư và sinh viên quốc tế, giúp duy trì sức sáng tạo."
+        },
+        {
+          "title": "Các siêu dải đô thị",
+          "text": "Hơn 82% dân số sống ở đô thị, nổi bật là dải siêu đô thị ven Đại Tây Dương (Niu Oóc – Oa-sinh-tơn – Bô-xtơn), vùng Ngũ Hồ và duyên hải Ca-li-phoóc-ni-a."
+        }
+      ]
+    },
+    "23": {
+      "title": "Hoa Kỳ – Kinh tế tri thức số 1 thế giới",
+      "location": "Nền kinh tế lớn nhất toàn cầu",
+      "shortDesc": "Dẫn đầu thế giới về GDP, tài chính ngân hàng, công nghệ phần mềm – bán dẫn Thung lũng Si-li-côn, hàng không vũ trụ và nông nghiệp hàng hóa.",
+      "takeaway": "Dịch vụ chiếm khoảng 80% GDP cùng hệ sinh thái đổi mới sáng tạo (Thung lũng Si-li-côn, Phố Wall, NASA) giữ vững vị thế kinh tế số 1 của Hoa Kỳ.",
+      "imageUrl": "https://c8.alamy.com/comp/T2BT46/economic-growth-in-the-united-states-concept-3d-rendering-isolated-on-white-background-T2BT46.jpg",
+      "videoUrl": "https://youtu.be/wvFWFUyG8M4",
+      "aspects": [
+        {
+          "title": "Dịch vụ & Tài chính áp đảo",
+          "text": "Khu vực dịch vụ tạo ra khoảng 80% GDP. Niu Oóc (Phố Wall) là trung tâm tài chính lớn nhất thế giới; đồng USD là đồng tiền dự trữ và thanh toán chủ chốt."
+        },
+        {
+          "title": "Công nghiệp công nghệ cao",
+          "text": "Chuyển dịch mạnh từ vành đai công nghiệp truyền thống (Đông Bắc) sang vành đai công nghệ cao ở phía Nam và Tây (Thung lũng Si-li-côn): AI, chip bán dẫn, hàng không Boeing, vũ trụ."
+        },
+        {
+          "title": "Nông nghiệp hàng hóa hiện đại",
+          "text": "Chỉ dưới 2% lao động làm nông nghiệp nhưng là nước xuất khẩu nông sản lớn hàng đầu thế giới (ngô, đậu tương, lúa mì, thịt bò) nhờ trang trại lớn và công nghệ số."
+        },
+        {
+          "title": "Hệ thống giáo dục – R&D",
+          "text": "Tập trung nhiều đại học nghiên cứu và tập đoàn công nghệ hàng đầu toàn cầu, dẫn đầu về chi tiêu nghiên cứu phát triển (R&D) và sở hữu trí tuệ."
+        }
+      ]
+    },
+    "24": {
+      "title": "Bra-xin – Rừng A-ma-dôn & Tự nhiên",
+      "location": "Nam Mỹ · ~8,5 triệu km² · Lớn thứ 5 thế giới",
+      "shortDesc": "Quốc gia lớn nhất Nam Mỹ, sở hữu phần lớn rừng mưa nhiệt đới A-ma-dôn — \"lá phổi xanh\" và kho đa dạng sinh học bậc nhất hành tinh.",
+      "takeaway": "Bảo vệ rừng nhiệt đới A-ma-dôn gắn chặt với điều hòa khí hậu toàn cầu và phát triển bền vững của cả Nam Mỹ lẫn thế giới.",
+      "imageUrl": "https://static.vecteezy.com/system/resources/previews/019/136/576/large_2x/brazil-map-with-detail-country-name-free-vector.jpg",
+      "videoUrl": "https://youtu.be/P4bWaKm_z58",
+      "aspects": [
+        {
+          "title": "Quốc gia lớn nhất Nam Mỹ",
+          "text": "Chiếm gần một nửa diện tích và dân số Nam Mỹ, giáp hầu hết các nước trong lục địa (trừ Chi-lê và Ê-cu-a-đo) với bờ biển Đại Tây Dương dài hơn 7.400 km."
+        },
+        {
+          "title": "Rừng mưa A-ma-dôn",
+          "text": "Lưu vực sông A-ma-dôn chiếm phần lớn phía Bắc và Tây Bắc Bra-xin, là khu rừng nhiệt đới lớn nhất thế giới, hấp thụ lượng lớn CO₂ và lưu giữ hàng triệu loài sinh vật."
+        },
+        {
+          "title": "Sơn nguyên Bra-xin",
+          "text": "Nằm ở phía Đông và Đông Nam với đất đỏ ba-dan màu mỡ, khí hậu nhiệt đới ôn hòa hơn, là vùng tập trung kinh tế, nông nghiệp và dân cư trọng điểm."
+        },
+        {
+          "title": "Bản sắc văn hóa đặc sắc",
+          "text": "Quốc gia nói tiếng Bồ Đào Nha lớn nhất thế giới, nổi tiếng toàn cầu với lễ hội Carnival ở Ri-ô đê Gia-nê-rô, vũ điệu Samba và văn hóa bóng đá."
+        }
+      ]
+    },
+    "25": {
+      "title": "Bra-xin – Nông sản & Công nghiệp Nam Mỹ",
+      "location": "Nền kinh tế lớn nhất Mỹ La-tinh",
+      "shortDesc": "Cường quốc xuất khẩu cà phê, đậu tương, đường mía, thịt bò hàng đầu thế giới; đồng thời đi đầu về nhiên liệu sinh học Ethanol và chế tạo máy bay.",
+      "takeaway": "Bra-xin là đầu tàu kinh tế Nam Mỹ nhờ thế mạnh vượt trội về nông nghiệp xuất khẩu, thủy điện, năng lượng sinh học và công nghiệp chế tạo.",
+      "imageUrl": "https://st.depositphotos.com/1439888/61048/i/450/depositphotos_610483320-stock-photo-economic-growth-brazil-uptrend-market.jpg",
+      "videoUrl": "https://youtu.be/VUFmHk6oTxI",
+      "aspects": [
+        {
+          "title": "Siêu cường nông sản xuất khẩu",
+          "text": "Đứng số 1 thế giới về sản xuất và xuất khẩu cà phê, đậu tương, nước cam, đường mía và thịt bò; cung cấp nguồn lương thực quan trọng cho toàn cầu."
+        },
+        {
+          "title": "Công nghiệp đa dạng",
+          "text": "Là nước công nghiệp phát triển nhất Nam Mỹ với các ngành luyện kim, khai thác quặng sắt, ô tô và đặc biệt là hãng chế tạo máy bay dân dụng Embraer."
+        },
+        {
+          "title": "Năng lượng xanh & Ethanol",
+          "text": "Hơn 80% điện năng đến từ nguồn tái tạo (chủ yếu là các nhà máy thủy điện lớn như I-tai-pu); tiên phong sử dụng xăng sinh học Ethanol từ cây mía."
+        },
+        {
+          "title": "Tập trung vùng Đông Nam",
+          "text": "Tam giác kinh tế Xao Pao-lô – Ri-ô đê Gia-nê-rô – Bê-lô Ô-ri-dôn-tê đóng góp phần lớn GDP; thủ đô Bra-xi-li-a được xây sâu trong nội địa để cân bằng phát triển."
+        }
+      ]
+    },
+    "26": {
+      "title": "Châu Đại Dương – Lục địa & Đảo",
+      "location": "Nam Thái Bình Dương · ~8,5 triệu km²",
+      "shortDesc": "Châu lục có diện tích nhỏ nhất gồm lục địa Ô-xtrây-li-a rộng lớn và hàng chục nghìn hòn đảo san hô, đảo núi lửa rải rác giữa Thái Bình Dương.",
+      "takeaway": "Sự tách biệt lâu dài giữa đại dương tạo nên hệ sinh vật đặc hữu độc nhất vô nhị và những nền văn hóa biển đảo giàu bản sắc.",
+      "imageUrl": "https://cdn.diaocthongthai.com/map/continent/australia/map-vi-2-hd.jpg",
+      "videoUrl": "https://youtu.be/vUtAqHWH3Ag",
+      "aspects": [
+        {
+          "title": "Cấu trúc lục địa & 3 chuỗi đảo",
+          "text": "Gồm lục địa Ô-xtrây-li-a (chiếm gần 90% diện tích), đảo Niu Di-lân, Niu Ghi-nê và 3 vùng đảo lớn: Mê-la-nê-di, Mi-crô-nê-di, Pô-li-nê-di."
+        },
+        {
+          "title": "Đảo núi lửa & Đảo san hô",
+          "text": "Các quốc đảo Thái Bình Dương có khí hậu nhiệt đới hải dương nóng ẩm, mưa nhiều, cảnh quan rừng dừa và rạn san hô tuyệt đẹp — được ví như \"thiên đường xanh\"."
+        },
+        {
+          "title": "Sinh vật đặc hữu độc đáo",
+          "text": "Do tách khỏi các lục địa khác từ rất sớm, châu lục bảo tồn hơn 75% loài thực vật và thú có túi đặc hữu như chuột túi (Kangaroo), gấu túi (Koala), thú mỏ vịt, bạch đàn."
+        },
+        {
+          "title": "Tác động biến đổi khí hậu",
+          "text": "Nhiều quốc đảo san hô thấp (như Tu-va-lu, Ki-ri-ba-ti) đang đối mặt trực tiếp với nguy cơ ngập lụt và xâm nhập mặn do mực nước biển dâng."
+        }
+      ]
+    },
+    "27": {
+      "title": "Ô-xtrây-li-a – Lục địa khô & Đô thị ven biển",
+      "location": "Nam bán cầu · ~7,7 triệu km² · ~27 triệu dân",
+      "shortDesc": "Quốc gia duy nhất chiếm trọn một lục địa, có phần lớn nội địa là hoang mạc khô nóng và dân cư tập trung chủ yếu dọc dải duyên hải Đông Nam.",
+      "takeaway": "Mật độ dân số cực thấp (khoảng 3,5 người/km²) nhưng mức độ đô thị hóa thuộc hàng cao nhất thế giới (trên 86%), tập trung ở các thành phố ven biển.",
+      "imageUrl": "https://duhocnamphong.vn/images/news/2020/04/original/nhung-dieu-thu-vi-cua-nuoc-uc_1587540519.jpg",
+      "videoUrl": "https://youtu.be/ofFvKqC1-7Q",
+      "aspects": [
+        {
+          "title": "Khí hậu khô hạn nội địa",
+          "text": "Đường chí tuyến Nam chạy qua giữa lục địa, dãy Trường Sơn Ô-xtrây-li-a ở phía Đông chắn gió ẩm từ biển khiến gần 70% diện tích nội địa là hoang mạc và bán hoang mạc."
+        },
+        {
+          "title": "Mật độ dân số rất thấp",
+          "text": "Diện tích lớn thứ 6 thế giới nhưng dân số chỉ khoảng 27 triệu người, tạo mật độ dân cư rất thưa (khoảng 3,5 người/km²)."
+        },
+        {
+          "title": "Đô thị hóa rất cao",
+          "text": "Hơn 86% dân số sống ở đô thị, tập trung áp đảo tại dải ven biển Đông Nam và Tây Nam ôn hòa với các thành phố nổi tiếng: Xít-ni, Men-bơn, Brít-xbơn, Pớt và thủ đô Can-bê-ra."
+        },
+        {
+          "title": "Xã hội đa văn hóa",
+          "text": "Bên cạnh người bản địa đã sinh sống hàng chục nghìn năm, phần lớn dân cư là người gốc Âu và cộng đồng nhập cư ngày càng tăng từ Châu Á, chất lượng sống rất cao."
+        }
+      ]
+    },
+    "28": {
+      "title": "Kinh tế Ô-xtrây-li-a – Khoáng sản & Dịch vụ",
+      "location": "Nền kinh tế phát triển thu nhập cao",
+      "shortDesc": "Vừa là \"mỏ tài nguyên\" xuất khẩu quặng sắt, than đá, khí hóa lỏng hàng đầu thế giới, vừa mạnh về nông nghiệp trang trại, giáo dục quốc tế và du lịch.",
+      "takeaway": "Sự kết hợp giữa tài nguyên khoáng sản dồi dào, chăn nuôi công nghệ cao và ngành dịch vụ giáo dục – tài chính chất lượng cao tạo nên sự thịnh vượng của Ô-xtrây-li-a.",
+      "imageUrl": "https://www.dulichvtv.vn/wp-content/uploads/uc-1.jpg",
+      "videoUrl": "https://youtu.be/cvVcJori_-4",
+      "aspects": [
+        {
+          "title": "Cường quốc xuất khẩu khoáng sản",
+          "text": "Đứng hàng đầu thế giới về xuất khẩu quặng sắt, than đá, khí tự nhiên hóa lỏng (LNG), bô-xít, li-ti (nguyên liệu pin xe điện) và vàng."
+        },
+        {
+          "title": "Chăn nuôi & Trồng trọt quy mô lớn",
+          "text": "Nổi tiếng toàn cầu với đàn cừu lấy len chất lượng cao, xuất khẩu thịt bò, lúa mì và rượu vang; vận hành theo mô hình trang trại hiện đại, tự động hóa."
+        },
+        {
+          "title": "Dịch vụ chiếm tỉ trọng chủ đạo",
+          "text": "Dịch vụ tạo hơn 70% GDP; đặc biệt là dịch vụ giáo dục đại học thu hút hàng trăm nghìn du học sinh quốc tế, y sinh học và tài chính."
+        },
+        {
+          "title": "Du lịch kỳ quan tự nhiên",
+          "text": "Sở hữu Rạn san hô Great Barrier lớn nhất thế giới, khối đá đỏ U-lu-ru và Nhà hát Con Sò Xít-ni, là điểm đến hấp dẫn toàn cầu."
+        }
+      ]
+    },
+    "29": {
+      "title": "Châu Nam Cực – Hoang mạc băng cực lạnh",
+      "location": "Vùng cực Nam · ~14,1 triệu km²",
+      "shortDesc": "Châu lục lạnh nhất, gió mạnh nhất và khô nhất hành tinh với 98% diện tích phủ lớp khiên băng khổng lồ chứa khoảng 70% trữ lượng nước ngọt thế giới.",
+      "takeaway": "Châu Nam Cực được gọi là \"cực lạnh\" của Trái Đất, có lớp băng dày trung bình trên 2 km và giữ vai trò cân bằng khí hậu – mực nước biển toàn cầu.",
+      "imageUrl": "https://hoc24.vn/images/summary/47_2.jpg",
+      "videoUrl": "https://youtu.be/UQ0G7w1J88s",
+      "aspects": [
+        {
+          "title": "Cực lạnh & Gió bão dữ dội",
+          "text": "Nhiệt độ quanh năm dưới 0°C, thấp kỷ lục từng ghi nhận gần -89°C (trạm Vô-xtốc). Là vùng khí áp cao nên gió thổi từ trung tâm ra ven bờ rất mạnh, thường vượt 60 km/h."
+        },
+        {
+          "title": "Khiên băng khổng lồ",
+          "text": "Khoảng 98% diện tích bị phủ bởi băng tuyết dày trung bình hơn 2.000 m, lưu giữ gần 70% tổng lượng nước ngọt trên Trái Đất; lượng giáng thủy cực thấp nên là hoang mạc băng."
+        },
+        {
+          "title": "Động vật thích nghi đặc biệt",
+          "text": "Trên đất liền hầu như không có thực vật bậc cao; vùng ven biển và đại dương xung quanh giàu sinh vật thích nghi lạnh như chim cánh cụt hoàng đế, hải cẩu, cá voi xanh và nhuyễn thể."
+        },
+        {
+          "title": "Nhạy cảm với biến đổi khí hậu",
+          "text": "Trái Đất nóng lên làm các thềm băng Nam Cực tan nhanh hơn, trực tiếp đe dọa làm dâng mực nước biển và thay đổi hoàn lưu đại dương toàn cầu."
+        }
+      ]
+    },
+    "30": {
+      "title": "Hiệp ước Nam Cực – Hòa bình & Khoa học",
+      "location": "Hiệp ước 1959 · Không có dân cư thường trú",
+      "shortDesc": "Châu lục duy nhất không thuộc chủ quyền quốc gia nào và không có dân cư thường trú, được bảo vệ làm khu bảo tồn thiên nhiên phục vụ nghiên cứu khoa học.",
+      "takeaway": "Hiệp ước Nam Cực (1959) quy định sử dụng Châu Nam Cực hoàn toàn vì mục đích hòa bình, tự do nghiên cứu khoa học và cấm khai thác khoáng sản.",
+      "imageUrl": "http://redsvn.net/wp-content/uploads/2020/03/1200px-Amundsen-scott-south_pole_station_2007_edit1.jpg",
+      "videoUrl": "https://youtu.be/hCjU4_KJt_I",
+      "aspects": [
+        {
+          "title": "Không có dân cư thường trú",
+          "text": "Do khí hậu quá khắc nghiệt, không có quốc gia hay cư dân bản địa sinh sống lâu dài; chỉ có khoảng 1.000–5.000 nhà khoa học làm việc luân phiên tại các trạm nghiên cứu."
+        },
+        {
+          "title": "Hiệp ước Nam Cực (1959)",
+          "text": "Được ký ngày 1/12/1959 (hiện hơn 50 nước tham gia), tạm gác các yêu sách lãnh thổ, cấm hoàn toàn hoạt động quân sự, thử vũ khí hạt nhân và thải chất phóng xạ."
+        },
+        {
+          "title": "Phòng thí nghiệm của nhân loại",
+          "text": "Các nhà khoa học khoan lõi băng hàng trăm nghìn năm để nghiên cứu lịch sử khí hậu, theo dõi tầng ô-dôn, thiên văn học và hệ sinh thái cực."
+        },
+        {
+          "title": "Bảo vệ môi trường nghiêm ngặt",
+          "text": "Nghị định thư Ma-đrít (1991) cấm khai thác tài nguyên khoáng sản (than, sắt, dầu khí tiềm năng) nhằm giữ nguyên vẹn hệ sinh thái tinh khiết cuối cùng trên Trái Đất."
+        }
+      ]
+    },
+    "01": {
+      "title": "Vị trí địa lí & Tự nhiên Châu Âu",
+      "location": "Phía tây lục địa Á – Âu, thuộc Bán cầu Bắc",
+      "shortDesc": "Châu lục có đường bờ biển bị cắt xẻ mạnh, đồng bằng rộng chiếm 2/3 diện tích và khí hậu ôn đới dịu mát nhờ dòng biển nóng Bắc Đại Tây Dương.",
+      "takeaway": "Địa hình chủ yếu là đồng bằng rộng lớn kết hợp khí hậu ôn đới hải dương thuận lợi cho giao thông và định cư.",
+      "imageUrl": "https://suretest.vn/FileUpload/14/Editor/Images/Dia7-b61-h1.PNG",
+      "videoUrl": "https://youtu.be/RHbbmAkJzuM",
+      "aspects": [
+        {
+          "title": "Vị trí & Bờ biển",
+          "text": "Nằm hoàn toàn ở bán cầu Bắc, ba mặt giáp biển và đại dương; bờ biển khúc khuỷu tạo nhiều vũng vịnh, bán đảo lớn như Xcan-đi-na-vi, I-bê-rich."
+        },
+        {
+          "title": "Địa hình nổi bật",
+          "text": "Đồng bằng Đông Âu và Trung Âu chiếm gần 2/3 diện tích. Núi già tập trung ở phía bắc và trung tâm; núi trẻ An-pơ, Các-pát cao đồ sộ ở phía nam."
+        },
+        {
+          "title": "Khí hậu ôn đới",
+          "text": "Đại bộ phận nằm trong đới ôn hòa. Phía tây có khí hậu ôn đới hải dương mưa quanh năm; càng vào sâu nội địa phía đông chuyển sang ôn đới lục địa."
+        },
+        {
+          "title": "Sông ngòi dày đặc",
+          "text": "Mạng lưới sông dày, nguồn nước dồi dào quanh năm. Các sông lớn như Đa-nuýp, Rai-nơ, Von-ga giữ vai trò huyết mạch vận tải thủy và thủy điện."
+        }
+      ]
+    },
+    "02": {
+      "title": "Dân cư & Đô thị hóa Châu Âu",
+      "location": "Toàn Châu Âu · Tỉ lệ dân thành thị khoảng 75%",
+      "shortDesc": "Châu Âu có cơ cấu dân số già hàng đầu thế giới, tỉ suất gia tăng tự nhiên rất thấp và mạng lưới đô thị phát triển sớm, văn minh.",
+      "takeaway": "Già hóa dân số và mức độ đô thị hóa cao khoảng 75% là hai nét đặc trưng nổi bật nhất của xã hội Châu Âu hiện đại.",
+      "imageUrl": "https://kienviet.net/wp-content/uploads/2021/05/kienviet-nhung-thay-doi-lon-ve-quy-hoach-do-thi-o-chau-au-trong-thoi-ky-cach-mang-cong-nghiep-11.jpg",
+      "videoUrl": "https://youtu.be/lqTDckVJFhM",
+      "aspects": [
+        {
+          "title": "Cơ cấu dân số già",
+          "text": "Tỉ suất sinh thấp và tuổi thọ trung bình cao (khoảng 78–82 tuổi) khiến tỉ lệ người trên 65 tuổi ngày càng lớn, gây thiếu hụt lao động trẻ."
+        },
+        {
+          "title": "Gia tăng & Nhập cư",
+          "text": "Tỉ suất gia tăng dân số tự nhiên rất thấp, nhiều nước có mức tăng âm. Nguồn nhập cư từ các châu lục khác góp phần bù đắp lực lượng lao động."
+        },
+        {
+          "title": "Đô thị hóa sớm & cao",
+          "text": "Hơn 75% dân số sống ở đô thị. Nhiều dải đô thị nối tiếp nhau tạo thành các vùng đô thị hiện đại như Luân Đôn, Pa-ri, Béc-lin, Mát-xcơ-va."
+        },
+        {
+          "title": "Trình độ học vấn cao",
+          "text": "Hệ thống y tế, phúc lợi xã hội và giáo dục phát triển lâu đời, tạo nên nguồn nhân lực có trình độ chuyên môn kỹ thuật hàng đầu."
+        }
+      ]
+    },
+    "03": {
+      "title": "Liên minh châu Âu (EU)",
+      "location": "27 quốc gia thành viên · Trụ sở tại Brúc-xen",
+      "shortDesc": "Tổ chức liên kết khu vực có mức độ hội nhập sâu rộng nhất thế giới với thị trường chung thống nhất và đồng tiền chung Euro.",
+      "takeaway": "EU hoạt động dựa trên 4 quyền tự do lưu thông (hàng hóa, dịch vụ, vốn, con người) và là trung tâm kinh tế – thương mại hàng đầu thế giới.",
+      "imageUrl": "https://phuongnam24h.com/img_data/images/lien-minh-chau-au-eu-co-bao-nhieu-nuoc-gom-nhung-quoc-gia-nao.jpg",
+      "videoUrl": "https://youtu.be/N2axObRVB18",
+      "aspects": [
+        {
+          "title": "Lịch sử hình thành",
+          "text": "Khởi nguồn từ Cộng đồng Than và Thép (1951), chính thức mang tên Liên minh châu Âu (EU) theo Hiệp ước Ma-xtrích năm 1993, hiện gồm 27 thành viên."
+        },
+        {
+          "title": "Thị trường chung 4 tự do",
+          "text": "Công dân và doanh nghiệp trong EU được tự do lưu thông hàng hóa, dịch vụ, tiền vốn và con người qua biên giới nội khối không rào cản thuế quan."
+        },
+        {
+          "title": "Đồng tiền chung Euro",
+          "text": "Hơn 20 quốc gia EU sử dụng đồng Euro (€), giúp giảm chi phí chuyển đổi tiền tệ, ổn định kinh tế vĩ mô và nâng cao vị thế tài chính toàn cầu."
+        },
+        {
+          "title": "Vị thế kinh tế toàn cầu",
+          "text": "EU là một trong 3 trung tâm kinh tế lớn nhất thế giới, dẫn đầu về tỷ trọng xuất nhập khẩu hàng hóa, dịch vụ và đầu tư trực tiếp nước ngoài."
+        }
+      ]
+    },
+    "04": {
+      "title": "Kinh tế xanh & Công nghiệp Châu Âu",
+      "location": "Tây Âu, Bắc Âu & Trung Âu",
+      "shortDesc": "Đi đầu toàn cầu về chuyển đổi năng lượng tái tạo, công nghiệp chế tạo chính xác cao, nông nghiệp hữu cơ và kinh tế tuần hoàn.",
+      "takeaway": "Châu Âu gắn tăng trưởng công nghiệp – dịch vụ hiện đại với mục tiêu phát triển bền vững và trung hòa các-bon.",
+      "imageUrl": "https://news.industriall-europe.eu/images/upload/2026/3/639082231665369690_Solidarity_(11).png?width=1200&height=630&rmode=max&scale=both",
+      "videoUrl": "https://youtu.be/m387mI4k-rs",
+      "aspects": [
+        {
+          "title": "Công nghiệp công nghệ cao",
+          "text": "Nổi tiếng toàn cầu về chế tạo ô tô (Đức, Pháp, I-ta-li-a), hàng không Airbus, dược phẩm, cơ khí chính xác và tự động hóa."
+        },
+        {
+          "title": "Chuyển đổi năng lượng xanh",
+          "text": "Tăng mạnh tỉ trọng điện gió ngoài khơi, điện mặt trời và thủy điện; hướng tới mục tiêu trung hòa khí thải các-bon vào năm 2050."
+        },
+        {
+          "title": "Nông nghiệp chuyên môn hóa",
+          "text": "Ứng dụng cơ giới hóa và công nghệ sinh học đạt năng suất rất cao với các sản phẩm đặc trưng: lúa mì, củ cải đường, sữa, thịt và rượu vang."
+        },
+        {
+          "title": "Dịch vụ & Du lịch dẫn đầu",
+          "text": "Khu vực dịch vụ chiếm hơn 70% GDP; là điểm đến du lịch quốc tế thu hút lượng khách lớn nhất thế giới nhờ di sản văn hóa dày đặc."
+        }
+      ]
+    },
+    "05": {
+      "title": "Tự nhiên đa dạng của Châu Á",
+      "location": "Châu lục rộng lớn nhất · ~44,4 triệu km²",
+      "shortDesc": "Lãnh thổ trải dài từ vùng cực Bắc đến quá Xích đạo, sở hữu đỉnh núi cao nhất thế giới và đủ mọi đới khí hậu trên Trái Đất.",
+      "takeaway": "Diện tích rộng lớn nhất thế giới tạo nên thiên nhiên Châu Á vô cùng phân hóa: núi cao đồ sộ ở trung tâm, khí hậu gió mùa và lục địa rõ nét.",
+      "imageUrl": "https://www.invert.vn/media/uploads/uploads/19133050-ban-do-chau-a-tren-trai-dat.png",
+      "videoUrl": "https://youtu.be/COCL4TaaXs0",
+      "aspects": [
+        {
+          "title": "Quy mô lãnh thổ đồ sộ",
+          "text": "Chiếm gần 30% diện tích đất nổi toàn cầu, kéo dài qua nhiều vĩ độ và kinh độ từ Bắc Băng Dương xuống Ấn Độ Dương và Thái Bình Dương."
+        },
+        {
+          "title": "Núi & Sơn nguyên trung tâm",
+          "text": "Tập trung hệ thống núi cao nhất thế giới (Hi-ma-lay-a với đỉnh Ê-vơ-rét 8.848 m) và sơn nguyên Tây Tạng, xen kẽ các đồng bằng châu thổ rộng lớn."
+        },
+        {
+          "title": "Đủ mọi đới khí hậu",
+          "text": "Phân hóa đa dạng từ cực – cận cực đến xích đạo. Nổi bật nhất là khí hậu gió mùa ẩm ở Đông Á, Nam Á, Đông Nam Á và khí hậu lục địa khô hạn ở nội địa."
+        },
+        {
+          "title": "Hệ thống sông lớn & Tài nguyên",
+          "text": "Có nhiều sông dài hàng đầu thế giới (Trường Giang, Hoàng Hà, Mê Công, Hằng, Ốp). Rất giàu dầu mỏ (Tây Nam Á), than đá, sắt và thiếc."
+        }
+      ]
+    },
+    "06": {
+      "title": "Dân cư & Tôn giáo Châu Á",
+      "location": "Trên 4,7 tỉ người (~59% dân số thế giới)",
+      "shortDesc": "Châu lục đông dân nhất hành tinh, cái nôi của nhiều nền văn minh cổ đại và bốn tôn giáo lớn có sức ảnh hưởng toàn cầu.",
+      "takeaway": "Châu Á chiếm gần 60% dân số toàn cầu, phân bố tập trung cao ở các đồng bằng châu thổ màu mỡ và đang chuyển dần sang cơ cấu dân số già.",
+      "imageUrl": "https://i.ytimg.com/vi/KglhcxxpBDk/maxresdefault.jpg",
+      "videoUrl": "https://youtu.be/dCJsnuZ2oF8",
+      "aspects": [
+        {
+          "title": "Quy mô dân số lớn nhất",
+          "text": "Với hơn 4,7 tỉ dân (chiếm gần 60% thế giới), Châu Á sở hữu hai quốc gia tỉ dân là Ấn Độ và Trung Quốc, cung cấp nguồn lao động và thị trường khổng lồ."
+        },
+        {
+          "title": "Phân bố không đồng đều",
+          "text": "Dân cư tập trung dày đặc tại các đồng bằng ven biển, châu thổ sông (Đông Á, Nam Á, Đông Nam Á) và rất thưa thớt ở vùng núi cao, hoang mạc nội địa."
+        },
+        {
+          "title": "Cái nôi 4 tôn giáo lớn",
+          "text": "Là nơi khởi nguồn của Ấn Độ giáo, Phật giáo (Nam Á), Ki-tô giáo và Hồi giáo (Tây Nam Á), tạo nên bức tranh văn hóa – kiến trúc đa sắc."
+        },
+        {
+          "title": "Xu hướng đô thị hóa nhanh",
+          "text": "Nhiều siêu đô thị hàng chục triệu dân hình thành nhanh chóng như Tô-ky-ô, Thượng Hải, Đê-li, Mum-bai, Xơ-un."
+        }
+      ]
+    },
+    "07": {
+      "title": "Nhật Bản – Tự nhiên & Con người",
+      "location": "Đông Á · Quần đảo 4 đảo lớn chính",
+      "shortDesc": "Quốc gia quần đảo nằm trên Vành đai lửa Thái Bình Dương, ít tài nguyên khoáng sản nhưng sở hữu nguồn nhân lực kỷ luật và sáng tạo.",
+      "takeaway": "Khắc phục điều kiện tự nhiên khắc nghiệt bằng kỷ luật lao động, giáo dục tinh hoa và công nghệ phòng chống thiên tai hàng đầu.",
+      "imageUrl": "https://img4.thuthuatphanmem.vn/uploads/2020/12/26/hinh-nen-nui-phu-si-nhat-ban_125916095.jpg",
+      "videoUrl": "https://youtu.be/tG7BL1MIMiQ",
+      "aspects": [
+        {
+          "title": "Quần đảo núi lửa",
+          "text": "Gồm 4 đảo lớn (Hô-cai-đô, Hôn-su, Xi-cô-cư, Kiu-xiu) và hàng nghìn đảo nhỏ. Đồi núi chiếm khoảng 80% diện tích, đồng bằng ven biển nhỏ hẹp."
+        },
+        {
+          "title": "Thiên tai & Khoáng sản",
+          "text": "Nằm trên Vành đai lửa Thái Bình Dương nên thường xuyên xảy ra động đất, núi lửa, sóng thần. Rất nghèo khoáng sản công nghiệp, phải nhập khẩu nguyên liệu."
+        },
+        {
+          "title": "Lợi thế kinh tế biển",
+          "text": "Bờ biển khúc khuỷu nhiều vũng vịnh kín gió để xây cảng nước sâu; nơi gặp nhau của dòng biển nóng Cư-rô-si-ô và lạnh Ô-i-a-si-ô tạo ngư trường cực giàu."
+        },
+        {
+          "title": "Nguồn nhân lực & Già hóa",
+          "text": "Người lao động cần cù, tự giác, ham học hỏi. Tuy nhiên Nhật Bản đang có tỉ lệ dân số già cao nhất thế giới, thúc đẩy mạnh ứng dụng tự động hóa."
+        }
+      ]
+    },
+    "08": {
+      "title": "Nhật Bản – Cường quốc Công nghệ",
+      "location": "Nền kinh tế phát triển hàng đầu Châu Á",
+      "shortDesc": "Dẫn đầu thế giới về cơ khí chế tạo, ô tô, rô-bốt công nghiệp, tàu cao tốc Shinkansen và hệ thống tài chính – thương mại toàn cầu.",
+      "takeaway": "Nhật Bản xây dựng nền kinh tế tri thức dựa vào nhập khẩu nguyên liệu, chế tạo sản phẩm công nghệ tinh xảo và xuất khẩu toàn cầu.",
+      "imageUrl": "https://img.freepik.com/premium-photo/japan-industrial-zone-mountain-fuji-shizuoka-prefecture_1028938-198976.jpg?w=1060",
+      "videoUrl": "https://youtu.be/dTQ4yPAjq3I",
+      "aspects": [
+        {
+          "title": "Công nghiệp chế tạo đỉnh cao",
+          "text": "Đứng đầu thế giới về sản xuất ô tô (Toyota, Honda), rô-bốt công nghiệp, đóng tàu, vi mạch điện tử, thiết bị quang học và vật liệu mới."
+        },
+        {
+          "title": "Hạ tầng giao thông siêu tốc",
+          "text": "Mạng lưới tàu cao tốc Shinkansen nổi tiếng về tốc độ và độ chính xác; hệ thống cảng biển nước sâu tập trung dọc bờ Thái Bình Dương."
+        },
+        {
+          "title": "Dịch vụ & Tài chính",
+          "text": "Khu vực dịch vụ chiếm hơn 70% GDP; Tô-ky-ô là trung tâm tài chính – chứng khoán lớn của thế giới; Nhật Bản là nhà đầu tư ODA hàng đầu."
+        },
+        {
+          "title": "Nông – Ngư nghiệp thâm canh",
+          "text": "Đất canh tác rất ít (khoảng 12%) nhưng năng suất cực cao nhờ công nghệ nhà kính, giống mới. Ngành nuôi trồng và đánh bắt thủy sản rất phát triển."
+        }
+      ]
+    },
+    "09": {
+      "title": "Trung Quốc – Lãnh thổ & Dân cư",
+      "location": "Đông Á · ~9,6 triệu km² · Hơn 1,4 tỉ dân",
+      "shortDesc": "Quốc gia có diện tích lớn thứ 3 thế giới với sự tương phản sâu sắc giữa miền Đông đồng bằng trù phú, đông dân và miền Tây núi cao, khô hạn.",
+      "takeaway": "Kinh tuyến 105°Đ chia Trung Quốc thành hai nửa tương phản: miền Đông đồng bằng gió mùa đông đúc và miền Tây núi cao hoang mạc thưa dân.",
+      "imageUrl": "https://cdn-media.sforum.vn/storage/app/media/thanhhuyen/%E1%BA%A3nh%20trung%20qu%E1%BB%91c/1/anh-trung-quoc-14.jpg",
+      "videoUrl": "https://youtu.be/uPGXneFb2Mw",
+      "aspects": [
+        {
+          "title": "Tương phản Đông – Tây",
+          "text": "Miền Đông gồm các đồng bằng châu thổ màu mỡ (Đông Bắc, Hoa Bắc, Hoa Trung, Hoa Nam) với khí hậu gió mùa; miền Tây là núi cao, sơn nguyên Tây Tạng và hoang mạc."
+        },
+        {
+          "title": "Quy mô dân số khổng lồ",
+          "text": "Hơn 1,4 tỉ dân, chiếm gần 18% dân số thế giới. Hơn 90% dân số tập trung ở nửa phía Đông, tạo ra mật độ dân số rất cao tại vùng duyên hải."
+        },
+        {
+          "title": "Chuyển dịch cơ cấu dân số",
+          "text": "Chính sách kế hoạch hóa lâu dài làm tỉ suất sinh giảm mạnh; hiện Trung Quốc đang đối mặt tốc độ già hóa nhanh và điều chỉnh chính sách khuyến sinh."
+        },
+        {
+          "title": "Đô thị hóa bùng nổ",
+          "text": "Tỉ lệ dân thành thị vượt 65% với các đại đô thị tầm cỡ toàn cầu như Bắc Kinh, Thượng Hải, Thâm Quyến, Quảng Châu, Trùng Khánh."
+        }
+      ]
+    }
+  }
+}
